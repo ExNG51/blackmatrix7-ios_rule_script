@@ -8,7 +8,7 @@
   },
   "compilerVersion": 1,
   "gateVersion": 1,
-  "sourceConfigDigest": "9423c58a4fd22495f32350eaad9d37cc9991f2fe46082b9178bda7f7598e1fc8",
+  "sourceConfigDigest": "8249c6c8d2df479850aaefc9cdfe277ece06be721d1a330816b29dad3ffdfdb7",
   "rulePaths": [
     "rule/Clash/Claude/Claude.list",
     "rule/Clash/Gemini/Gemini.list",
